@@ -14,7 +14,7 @@ Signed-off-by: sbwml <admin@cooluc.com>
  #include <linux/netfilter/x_tables.h>
  #include <linux/netfilter/xt_set.h>
  #include "natflow_common.h"
-+#if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 18, 22)
++#if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 11, 0)
 +static inline ip_set_id_t compat_ip_set_get_byname(struct net *net, const char *name, struct ip_set **set)
 +{
 +	return ip_set_get_byname(net, (const struct nlattr *)name, set);
